@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed - ShopSphere</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ShopSphere</a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" id="auth-link">Login</a>
+                <a href="cart.html" class="cart-link">
+                    Cart
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container order-confirmation">
+            <h2>Thank You For Your Order!</h2>
+            <div id="order-summary">
+                </div>
+            <a href="index.html" class="btn">Continue Shopping</a>
+        </div>
+    </main>
+    
+<footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 ShopSphere. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const order = JSON.parse(localStorage.getItem('latestOrder'));
+        const summaryContainer = document.getElementById('order-summary');
+        
+        if (order) {
+            let itemsHTML = order.items.map(item => `<li>${item.name} (x${item.quantity})</li>`).join('');
+            summaryContainer.innerHTML = `
+                <p><strong>Order ID:</strong> ${order.orderId}</p>
+                <p><strong>Name:</strong> ${order.customerName}</p>
+                <p><strong>Total:</strong> $${order.total.toFixed(2)}</p>
+                <h3>Items Purchased:</h3>
+                <ul>${itemsHTML}</ul>
+            `;
+        } else {
+            summaryContainer.innerHTML = '<p>No recent order found.</p>';
+        }
+    });
+    </script>
+</body>
+</html>

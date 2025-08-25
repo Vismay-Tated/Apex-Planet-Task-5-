@@ -1,0 +1,357 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #00232f;   /* Neon Teal */
+    --secondary-color: #a39f9f; /* Light gray for secondary text */
+    --bg-color: #141414;       /* Dark charcoal background */
+    --surface-color: #3a414e;  /* A slightly lighter color for cards, forms */
+    --text-color: #eaeaea;     /* Light text for readability */
+    --header-bg: #262626;      /* Same as background for a seamless look */
+    --footer-bg: #252a34;      /* Same as background */
+    --footer-text: #eaeaea;
+    --border-color: #555962;
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+/* --- Dark Theme Adjustments --- */
+
+/* Apply the new surface color to elements that were white */
+.product-card, .form-container, #filters {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Make the logo stand out with the primary color */
+.logo {
+    color: var(--primary-color);
+}
+
+/* Style form inputs for the dark theme */
+.form-group input, .form-group select, .form-group textarea {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Ensure placeholder text is visible in dark inputs */
+.form-group input::placeholder {
+    color: var(--secondary-color);
+    opacity: 0.7;
+}
+
+/* Change link color to be more vibrant on a dark background */
+a {
+    color: var(--primary-color);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Header & Navigation --- */
+.header {
+    background-color: var(--header-bg);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cart-link {
+    position: relative;
+    padding: 5px;
+}
+
+#cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.hero .btn {
+    background-color: #fff;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* --- Product Grid & Cards --- */
+.featured-products {
+    padding: 40px 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.product-card-img {
+    width: 100%;
+    height: 300px;
+    object-fit:scale-down;
+}
+
+.product-card-body {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.product-card-price {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin-top: auto;
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* --- Form Styles (for Login, Checkout, Contact) --- */
+.form-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* --- Products Page: Filters --- */
+.products-page-layout {
+    display: flex;
+    gap: 20px;
+    padding: 40px 0;
+}
+
+#filters {
+    flex: 0 0 250px; /* Sidebar width */
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    height:fit-content;
+}
+
+#filters h3 {
+    margin-top: 0;
+}
+
+#product-list {
+    flex-grow: 1;
+}
+
+/* --- Product Detail Page --- */
+.product-detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 40px 0;
+    align-items: center;
+}
+.product-detail-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+.product-detail-info h1 {
+    margin-top: 0;
+}
+.product-price {
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+    margin-bottom: 20px;
+}
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.quantity-selector input {
+    width: 50px;
+    text-align: center;
+}
+
+/* --- Cart Page --- */
+.cart-page, .checkout-page, .order-confirmation {
+    padding: 40px 0;
+}
+.cart-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+    align-items: center;
+}
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.cart-item-info {
+    flex-grow: 1;
+}
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.cart-summary {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    text-align: right;
+}
+.cart-summary h2 {
+    margin-top: 0;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .nav {
+        display: none; /* Simple hiding for now, can be replaced with a hamburger menu */
+    }
+    .header .container {
+       flex-wrap: wrap;
+    }
+     .products-page-layout {
+        flex-direction: column;
+    }
+    #filters {
+        flex-basis: auto;
+    }
+    .product-detail-layout {
+        grid-template-columns: 1fr;
+    }
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+main{
+    color:rgb(31, 31, 31);
+}

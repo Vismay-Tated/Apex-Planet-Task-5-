@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "name": "Suryaflame Induction Cooktop",
+    "price": 2499,
+    "category": "home-kitchen",
+    "description": "Energy-efficient induction cooktop with feather-touch controls and auto-pan detection. Perfect for modern Indian kitchens.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Induction+Cooktop"
+  },
+  {
+    "id": 2,
+    "name": "Jaipuri Bandhani Saree",
+    "price": 1899,
+    "category": "fashion-women",
+    "description": "Authentic Jaipuri Bandhani saree in vibrant colours, made from pure georgette fabric. Ideal for festive occasions.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Bandhani+Saree"
+  },
+  {
+    "id": 3,
+    "name": "Himalayan Organics Basmati Rice (5kg)",
+    "price": 750,
+    "category": "groceries",
+    "description": "Premium quality, long-grain basmati rice sourced from the foothills of the Himalayas. Aged for perfect aroma and flavour.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Basmati+Rice"
+  },
+  {
+    "id": 4,
+    "name": "DesiSwag Men's Kurta Pajama Set",
+    "price": 1599,
+    "category": "fashion-men",
+    "description": "Elegant cotton-silk blend Kurta Pajama set for men. Perfect for weddings, festivals, and cultural events.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Mens+Kurta"
+  },
+  {
+    "id": 5,
+    "name": "BharatConnect 4G Smartphone",
+    "price": 8999,
+    "category": "electronics",
+    "description": "Affordable 4G smartphone with a 6.5-inch display, 4GB RAM, and a 5000mAh battery. Made for India.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=4G+Smartphone"
+  },
+  {
+    "id": 6,
+    "name": "Mysore Sandal Soap (Pack of 4)",
+    "price": 280,
+    "category": "personal-care",
+    "description": "Classic Mysore Sandal Soap, enriched with pure sandalwood oil for glowing skin. A timeless Indian fragrance.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Sandal+Soap"
+  },
+  {
+    "id": 7,
+    "name": "Priya Foods Mango Pickle (1kg)",
+    "price": 320,
+    "category": "groceries",
+    "description": "Traditional Andhra-style Avakaya mango pickle. Spicy, tangy, and irresistibly delicious.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Mango+Pickle"
+  },
+  {
+    "id": 8,
+    "name": "Kanjeevaram Silk Saree",
+    "price": 7999,
+    "category": "fashion-women",
+    "description": "Exquisite pure Kanjeevaram silk saree with intricate zari work. A masterpiece for a bridal trousseau.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Kanjeevaram+Saree"
+  },
+  {
+    "id": 9,
+    "name": "Bajaj Ceiling Fan",
+    "price": 1799,
+    "category": "home-kitchen",
+    "description": "High-speed ceiling fan with a durable motor and aerodynamic blades for maximum air delivery.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Ceiling+Fan"
+  },
+  {
+    "id": 10,
+    "name": "Tata Tea Gold (1kg)",
+    "price": 550,
+    "category": "groceries",
+    "description": "A perfect blend of long leaves and CTC granules for a rich aroma and strong taste.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Tata+Tea"
+  },
+  {
+    "id": 11,
+    "name": "Amul Ghee (1 Litre)",
+    "price": 530,
+    "category": "groceries",
+    "description": "Pure cow ghee made from fresh cream. Granular texture and rich aroma, perfect for Indian cooking.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Amul+Ghee"
+  },
+  {
+    "id": 12,
+    "name": "Nehru Jacket for Men",
+    "price": 2100,
+    "category": "fashion-men",
+    "description": "Stylish sleeveless Modi/Nehru jacket in raw silk fabric. A versatile addition to any ethnic wardrobe.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Nehru+Jacket"
+  },
+  {
+    "id": 13,
+    "name": "VedaLife Ayurvedic Shampoo",
+    "price": 450,
+    "category": "personal-care",
+    "description": "Herbal shampoo with Amla, Reetha, and Shikakai extracts for strong and healthy hair.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Ayurvedic+Shampoo"
+  },
+  {
+    "id": 14,
+    "name": "Raga Wireless Earbuds",
+    "price": 2999,
+    "category": "electronics",
+    "description": "True wireless earbuds with deep bass and up to 24 hours of playtime. Designed for the Indian music lover.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Wireless+Earbuds"
+  },
+  {
+    "id": 15,
+    "name": "Pashmina Shawl",
+    "price": 5500,
+    "category": "fashion-women",
+    "description": "Handwoven pure Pashmina shawl from Kashmir with delicate embroidery. Luxuriously soft and warm.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Pashmina+Shawl"
+  },
+  {
+    "id": 16,
+    "name": "Hawkins Pressure Cooker (5 Litre)",
+    "price": 1999,
+    "category": "home-kitchen",
+    "description": "Durable and safe pressure cooker, an essential for every Indian kitchen. Cooks food faster.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Pressure+Cooker"
+  },
+  {
+    "id": 17,
+    "name": "Aashirvaad Atta (10kg)",
+    "price": 420,
+    "category": "groceries",
+    "description": "Whole wheat atta made from the choicest grains, for soft and fluffy rotis.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Aashirvaad+Atta"
+  },
+  {
+    "id": 18,
+    "name": "Kolhapuri Chappal for Men",
+    "price": 899,
+    "category": "fashion-men",
+    "description": "Handcrafted authentic leather Kolhapuri chappals. Stylish, comfortable, and durable.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Kolhapuri+Chappal"
+  },
+  {
+    "id": 19,
+    "name": "Dabur Chyawanprash (1kg)",
+    "price": 380,
+    "category": "personal-care",
+    "description": "Ayurvedic health supplement to boost immunity and provide energy.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Chyawanprash"
+  },
+  {
+    "id": 20,
+    "name": "Prestige Mixer Grinder",
+    "price": 3200,
+    "category": "home-kitchen",
+    "description": "Powerful 750W mixer grinder with 3 stainless steel jars for all your grinding needs.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Mixer+Grinder"
+  },
+  {
+    "id": 21,
+    "name": "Anarkali Kurti Suit",
+    "price": 2599,
+    "category": "fashion-women",
+    "description": "Elegant floor-length Anarkali kurti with matching dupatta. Made from Rayon fabric for a comfortable fit.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Anarkali+Suit"
+  },
+  {
+    "id": 22,
+    "name": "Fortune Sunlite Refined Sunflower Oil (5L)",
+    "price": 850,
+    "category": "groceries",
+    "description": "Light and healthy refined sunflower oil, rich in vitamins A, D & E.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Sunflower+Oil"
+  },
+  {
+    "id": 23,
+    "name": "Ajanta Wall Clock",
+    "price": 599,
+    "category": "home-kitchen",
+    "description": "Classic analog wall clock with a silent sweep movement. A perfect addition to your living room.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Wall+Clock"
+  },
+  {
+    "id": 24,
+    "name": "Patanjali Dant Kanti Toothpaste (200g)",
+    "price": 90,
+    "category": "personal-care",
+    "description": "Ayurvedic toothpaste with herbs and essential oils for healthy teeth and gums.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Dant+Kanti"
+  },
+  {
+    "id": 25,
+    "name": "Dharma Smart TV 43-inch",
+    "price": 22999,
+    "category": "electronics",
+    "description": "43-inch Full HD Smart LED TV with built-in Chromecast and popular streaming apps.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Smart+TV"
+  },
+  {
+    "id": 26,
+    "name": "Ethnic Jutti for Women",
+    "price": 799,
+    "category": "fashion-women",
+    "description": "Handcrafted Punjabi juttis with intricate thread work. Perfect for pairing with ethnic wear.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Ethnic+Jutti"
+  },
+  {
+    "id": 27,
+    "name": "Rajasthani Wooden Spice Box",
+    "price": 1200,
+    "category": "home-kitchen",
+    "description": "Beautifully carved wooden masala dabba to store all your essential Indian spices.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Spice+Box"
+  },
+  {
+    "id": 28,
+    "name": "Men's Formal Shirt",
+    "price": 999,
+    "category": "fashion-men",
+    "description": "Slim-fit formal cotton shirt for men. Available in various solid colours for a sharp office look.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Formal+Shirt"
+  },
+  {
+    "id": 29,
+    "name": "Cadbury Dairy Milk Silk (Pack of 3)",
+    "price": 240,
+    "category": "groceries",
+    "description": "Indulge in the rich, smooth, and creamy taste of Cadbury Dairy Milk Silk chocolate.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Dairy+Milk+Silk"
+  },
+  {
+    "id": 30,
+    "name": "Khadi Natural Rose Water",
+    "price": 150,
+    "category": "personal-care",
+    "description": "Pure and natural rose water toner for skin cleansing and hydration. Paraben and SLS free.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Rose+Water"
+  },
+  {
+    "id": 31,
+    "name": "Inalsa Food Processor",
+    "price": 4500,
+    "category": "home-kitchen",
+    "description": "A complete food preparation solution with chopping, slicing, juicing, and kneading attachments.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Food+Processor"
+  },
+  {
+    "id": 32,
+    "name": "Lucknowi Chikankari Kurti",
+    "price": 1799,
+    "category": "fashion-women",
+    "description": "Hand-embroidered Chikankari kurti from Lucknow. Elegant and comfortable for daily wear.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Chikankari+Kurti"
+  },
+  {
+    "id": 33,
+    "name": "Parle-G Gold Biscuits (1kg)",
+    "price": 140,
+    "category": "groceries",
+    "description": "The original gluco-biscuit, a favorite chai-time snack across India.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Parle-G"
+  },
+  {
+    "id": 34,
+    "name": "Yuga Fitness Yoga Mat",
+    "price": 899,
+    "category": "personal-care",
+    "description": "Anti-skid yoga mat with extra cushioning for a comfortable workout session.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Yoga+Mat"
+  },
+  {
+    "id": 35,
+    "name": "JBL Tune Portable Speaker",
+    "price": 2199,
+    "category": "electronics",
+    "description": "Compact Bluetooth speaker with powerful sound and 5 hours of playtime. Waterproof design.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Portable+Speaker"
+  },
+  {
+    "id": 36,
+    "name": "Men's Pathani Suit",
+    "price": 2400,
+    "category": "fashion-men",
+    "description": "Traditional Pathani suit in a comfortable cotton fabric. Perfect for Eid and other celebrations.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Pathani+Suit"
+  },
+  {
+    "id": 37,
+    "name": "Milton Thermosteel Flask (1 Litre)",
+    "price": 950,
+    "category": "home-kitchen",
+    "description": "Insulated steel flask that keeps beverages hot or cold for 24 hours.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Thermos+Flask"
+  },
+  {
+    "id": 38,
+    "name": "MDH Garam Masala (100g)",
+    "price": 75,
+    "category": "groceries",
+    "description": "Aromatic blend of ground spices, essential for flavouring various Indian dishes.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Garam+Masala"
+  },
+  {
+    "id": 39,
+    "name": "Silver Jhumka Earrings",
+    "price": 1500,
+    "category": "fashion-women",
+    "description": "Oxidized silver jhumka earrings with intricate detailing. A timeless piece of ethnic jewelry.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Jhumka+Earrings"
+  },
+  {
+    "id": 40,
+    "name": "Himalaya Neem Face Wash",
+    "price": 170,
+    "category": "personal-care",
+    "description": "Soap-free herbal face wash that helps prevent pimples. Cleanses and purifies the skin.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Neem+Face+Wash"
+  },
+  {
+    "id": 41,
+    "name": "Sanskriti Handcrafted Diya Set",
+    "price": 499,
+    "category": "home-kitchen",
+    "description": "Set of 12 decorative terracotta diyas, hand-painted by rural artisans. Perfect for Diwali.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Diya+Set"
+  },
+  {
+    "id": 42,
+    "name": "Prakriti Power Bank 20000mAh",
+    "price": 1999,
+    "category": "electronics",
+    "description": "High-capacity power bank with fast charging support for all your devices.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Power+Bank"
+  },
+  {
+    "id": 43,
+    "name": "FabIndia Cotton Dupatta",
+    "price": 699,
+    "category": "fashion-women",
+    "description": "Block-printed cotton dupatta that can be styled with kurtis and salwar suits.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Cotton+Dupatta"
+  },
+  {
+    "id": 44,
+    "name": "Everest Turmeric Powder (500g)",
+    "price": 120,
+    "category": "groceries",
+    "description": "Pure and authentic Haldi powder with a rich colour and aroma.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Turmeric+Powder"
+  },
+  {
+    "id": 45,
+    "name": "Men's Leather Belt",
+    "price": 750,
+    "category": "fashion-men",
+    "description": "Genuine leather belt with a classic buckle. A staple accessory for formal and casual wear.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Leather+Belt"
+  },
+  {
+    "id": 46,
+    "name": "Biotique Bio Morning Nectar Moisturizer",
+    "price": 280,
+    "category": "personal-care",
+    "description": "Lightening and nourishing lotion for all skin types. Blended with pure honey and seaweed.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Moisturizer"
+  },
+  {
+    "id": 47,
+    "name": "Butterfly Electric Kettle",
+    "price": 999,
+    "category": "home-kitchen",
+    "description": "1.5 Litre stainless steel electric kettle for quickly boiling water for tea or coffee.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Electric+Kettle"
+  },
+  {
+    "id": 48,
+    "name": "Lehenga Choli Set",
+    "price": 4500,
+    "category": "fashion-women",
+    "description": "Semi-stitched designer lehenga choli with heavy embroidery work for weddings and parties.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Lehenga+Choli"
+  },
+  {
+    "id": 49,
+    "name": "Desi Tales Laptop Bag",
+    "price": 1399,
+    "category": "electronics",
+    "description": "Water-resistant laptop bag with ethnic Indian motifs. Fits up to a 15.6-inch laptop.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Laptop+Bag"
+  },
+  {
+    "id": 50,
+    "name": "Haldiram's Soan Papdi (500g)",
+    "price": 180,
+    "category": "groceries",
+    "description": "A popular flaky and sweet Indian dessert, perfect for gifting during festivals.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Soan+Papdi"
+  },
+  {
+    "id": 51,
+    "name": "Men's Denim Jeans",
+    "price": 1499,
+    "category": "fashion-men",
+    "description": "Comfortable slim-fit denim jeans with stretch fabric for all-day wear.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Denim+Jeans"
+  },
+  {
+    "id": 52,
+    "name": "Lotus Herbals Sunscreen SPF 50",
+    "price": 350,
+    "category": "personal-care",
+    "description": "Matte-finish sunscreen that provides broad-spectrum protection from UVA and UVB rays.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Sunscreen"
+  },
+  {
+    "id": 53,
+    "name": "Pigeon Non-Stick Tawa",
+    "price": 650,
+    "category": "home-kitchen",
+    "description": "Durable non-stick tawa, perfect for making dosas, chapatis, and pancakes.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Non-Stick+Tawa"
+  },
+  {
+    "id": 54,
+    "name": "Women's Palazzo Pants",
+    "price": 899,
+    "category": "fashion-women",
+    "description": "Wide-leg palazzo pants in a comfortable rayon fabric. Can be paired with kurtis or tops.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Palazzo+Pants"
+  },
+  {
+    "id": 55,
+    "name": "Logitech Wireless Mouse",
+    "price": 799,
+    "category": "electronics",
+    "description": "Reliable and compact wireless mouse with a long battery life.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Wireless+Mouse"
+  },
+  {
+    "id": 56,
+    "name": "Saffola Masala Oats (1kg)",
+    "price": 250,
+    "category": "groceries",
+    "description": "A healthy and tasty breakfast option with the goodness of oats and Indian masala flavour.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Masala+Oats"
+  },
+  {
+    "id": 57,
+    "name": "Men's Sherwani",
+    "price": 8999,
+    "category": "fashion-men",
+    "description": "Elegant embroidered sherwani for grooms and groomsmen. Comes with matching churidar.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Sherwani"
+  },
+  {
+    "id": 58,
+    "name": "Kama Ayurveda Kumkumadi Oil",
+    "price": 2550,
+    "category": "personal-care",
+    "description": "A miraculous beauty fluid for skin brightening and treating pigmentation.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Kumkumadi+Oil"
+  },
+  {
+    "id": 59,
+    "name": "Cello Opalware Dinner Set (32 Pieces)",
+    "price": 2999,
+    "category": "home-kitchen",
+    "description": "Chip-resistant and lightweight opalware dinner set, perfect for daily use and gifting.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Dinner+Set"
+  },
+  {
+    "id": 60,
+    "name": "Patiala Salwar Suit",
+    "price": 1999,
+    "category": "fashion-women",
+    "description": "Traditional Punjabi Patiala salwar suit in vibrant colours with a printed dupatta.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Patiala+Suit"
+  },
+  {
+    "id": 61,
+    "name": "SanDisk 128GB Pen Drive",
+    "price": 999,
+    "category": "electronics",
+    "description": "High-speed USB 3.0 pen drive for easy data transfer and storage.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Pen+Drive"
+  },
+  {
+    "id": 62,
+    "name": "Brooke Bond Red Label Tea (1kg)",
+    "price": 520,
+    "category": "groceries",
+    "description": "Strong and flavourful tea processed with 'Tannin Lock' technology for a great taste.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Red+Label+Tea"
+  },
+  {
+    "id": 63,
+    "name": "Rajasthani Kurta for Men",
+    "price": 1299,
+    "category": "fashion-men",
+    "description": "Angrakha style Rajasthani kurta with block prints. A unique ethnic piece.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Rajasthani+Kurta"
+  },
+  {
+    "id": 64,
+    "name": "Parachute Coconut Oil (500ml)",
+    "price": 210,
+    "category": "personal-care",
+    "description": "100% pure coconut oil for healthy hair and nourished skin.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Coconut+Oil"
+  },
+  {
+    "id": 65,
+    "name": "Solimo Bedsheet Set",
+    "price": 1199,
+    "category": "home-kitchen",
+    "description": "King-size cotton bedsheet with two matching pillow covers. Soft and comfortable.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Bedsheet+Set"
+  },
+  {
+    "id": 66,
+    "name": "Sharara Suit for Women",
+    "price": 3200,
+    "category": "fashion-women",
+    "description": "Trendy sharara suit with short kurti and flared pants. Perfect for party wear.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Sharara+Suit"
+  },
+  {
+    "id": 67,
+    "name": "HP DeskJet Ink Advantage Printer",
+    "price": 6500,
+    "category": "electronics",
+    "description": "All-in-one wireless printer for affordable printing, scanning, and copying.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Printer"
+  },
+  {
+    "id": 68,
+    "name": "Maggi 2-Minute Noodles (Family Pack)",
+    "price": 96,
+    "category": "groceries",
+    "description": "India's favourite instant noodles, ready in just 2 minutes.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Maggi"
+  },
+  {
+    "id": 69,
+    "name": "Men's Jodhpuri Suit",
+    "price": 7500,
+    "category": "fashion-men",
+    "description": "Royal Jodhpuri suit, also known as a Bandhgala. A symbol of Indian aristocracy and style.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Jodhpuri+Suit"
+  },
+  {
+    "id": 70,
+    "name": "VLCC Gold Facial Kit",
+    "price": 250,
+    "category": "personal-care",
+    "description": "A complete facial kit for a salon-like glow at home. Infused with 24-carat gold.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Facial+Kit"
+  },
+  {
+    "id": 71,
+    "name": "Borosil Glass Tiffin Box",
+    "price": 899,
+    "category": "home-kitchen",
+    "description": "Microwave-safe glass lunch box with airtight lids to keep food fresh.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Tiffin+Box"
+  },
+  {
+    "id": 72,
+    "name": "Ethnic Clutch Bag",
+    "price": 999,
+    "category": "fashion-women",
+    "description": "Embroidered clutch bag with a metal frame. A perfect accessory for traditional outfits.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Clutch+Bag"
+  },
+  {
+    "id": 73,
+    "name": "TP-Link Wi-Fi Router",
+    "price": 1499,
+    "category": "electronics",
+    "description": "High-speed dual-band Wi-Fi router for seamless streaming and gaming.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Wi-Fi+Router"
+  },
+  {
+    "id": 74,
+    "name": "Kissan Mixed Fruit Jam (700g)",
+    "price": 220,
+    "category": "groceries",
+    "description": "A delicious jam made from a blend of 8 different fruits.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Mixed+Fruit+Jam"
+  },
+  {
+    "id": 75,
+    "name": "Men's Ethnic Mojari",
+    "price": 1100,
+    "category": "fashion-men",
+    "description": "Handcrafted ethnic footwear with intricate embroidery. Perfect for sherwanis and kurtas.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Ethnic+Mojari"
+  },
+  {
+    "id": 76,
+    "name": "Forest Essentials Body Ubtan",
+    "price": 1075,
+    "category": "personal-care",
+    "description": "A traditional Ayurvedic body cleanser with sundried herbs, roots, and flowers.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Body+Ubtan"
+  },
+  {
+    "id": 77,
+    "name": "Wonderchef Nutri-Blend Blender",
+    "price": 2500,
+    "category": "home-kitchen",
+    "description": "Compact and powerful blender for making smoothies, juices, and chutneys.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Nutri-Blend"
+  },
+  {
+    "id": 78,
+    "name": "Designer Blouse for Saree",
+    "price": 1299,
+    "category": "fashion-women",
+    "description": "Readymade designer blouse with modern cuts and traditional embroidery.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Designer+Blouse"
+  },
+  {
+    "id": 79,
+    "name": "Amkette EvoFox Gaming Keyboard",
+    "price": 1899,
+    "category": "electronics",
+    "description": "Backlit gaming keyboard with responsive keys and a durable build.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Gaming+Keyboard"
+  },
+  {
+    "id": 80,
+    "name": "Britannia Good Day Cashew Cookies",
+    "price": 100,
+    "category": "groceries",
+    "description": "Buttery cookies loaded with cashew nuts for a delightful crunch.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Good+Day+Cookies"
+  },
+  {
+    "id": 81,
+    "name": "Cotton Dhoti for Men",
+    "price": 599,
+    "category": "fashion-men",
+    "description": "Traditional cotton dhoti with a simple border. A staple of Indian ethnic wear.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Cotton+Dhoti"
+  },
+  {
+    "id": 82,
+    "name": "Nivea Soft Light Moisturizer",
+    "price": 299,
+    "category": "personal-care",
+    "description": "A light and non-greasy moisturizing cream for face, hands, and body.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Nivea+Soft"
+  },
+  {
+    "id": 83,
+    "name": "Brass Pooja Thali Set",
+    "price": 1500,
+    "category": "home-kitchen",
+    "description": "A complete brass thali set with diya, bell, and incense holder for daily worship.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Pooja+Thali"
+  },
+  {
+    "id": 84,
+    "name": "Kundan Necklace Set",
+    "price": 2800,
+    "category": "fashion-women",
+    "description": "Stunning Kundan jewelry set with matching earrings, perfect for weddings.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Kundan+Set"
+  },
+  {
+    "id": 85,
+    "name": "Amazon Echo Dot (4th Gen)",
+    "price": 3999,
+    "category": "electronics",
+    "description": "Smart speaker with Alexa. Control your smart home, listen to music, and get news updates with your voice.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Echo+Dot"
+  },
+  {
+    "id": 86,
+    "name": "Paper Boat Aamras Juice (Pack of 6)",
+    "price": 240,
+    "category": "groceries",
+    "description": "Delicious and refreshing mango juice that tastes just like homemade aamras.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Aamras+Juice"
+  },
+  {
+    "id": 87,
+    "name": "Men's Traditional Safa/Pagri",
+    "price": 899,
+    "category": "fashion-men",
+    "description": "Pre-stitched traditional turban for weddings and special occasions. Available in various colors.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Safa"
+  },
+  {
+    "id": 88,
+    "name": "Kesh King Ayurvedic Hair Oil",
+    "price": 300,
+    "category": "personal-care",
+    "description": "Clinically proven to reduce hair fall and promote hair growth.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Hair+Oil"
+  },
+  {
+    "id": 89,
+    "name": "Jaipuri Razai (Quilt)",
+    "price": 2200,
+    "category": "home-kitchen",
+    "description": "Lightweight and warm hand-block printed Jaipuri quilt. Perfect for mild winters.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Jaipuri+Razai"
+  },
+  {
+    "id": 90,
+    "name": "Bandhej Print Kaftan",
+    "price": 1499,
+    "category": "fashion-women",
+    "description": "Comfortable and stylish kaftan dress with traditional Bandhej print.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Kaftan"
+  },
+  {
+    "id": 91,
+    "name": "Mi Smart Band 6",
+    "price": 2999,
+    "category": "electronics",
+    "description": "Fitness tracker with a large display, SpO2 monitoring, and 30 fitness modes.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Smart+Band"
+  },
+  {
+    "id": 92,
+    "name": "Nestle Everyday Dairy Whitener (1kg)",
+    "price": 480,
+    "category": "groceries",
+    "description": "Makes your tea and coffee richer and creamier.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Dairy+Whitener"
+  },
+  {
+    "id": 93,
+    "name": "Men's Casual Loafers",
+    "price": 1699,
+    "category": "fashion-men",
+    "description": "Comfortable and stylish loafers for casual outings.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Loafers"
+  },
+  {
+    "id": 94,
+    "name": "Mamaearth Ubtan Face Mask",
+    "price": 499,
+    "category": "personal-care",
+    "description": "Face mask with saffron and turmeric for skin brightening and tan removal.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Ubtan+Face+Mask"
+  },
+  {
+    "id": 95,
+    "name": "Clay Kadhai for Cooking",
+    "price": 799,
+    "category": "home-kitchen",
+    "description": "Earthenware kadhai for slow cooking that retains nutrients and adds a unique flavour.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Clay+Kadhai"
+  },
+  {
+    "id": 96,
+    "name": "Silk Stole for Women",
+    "price": 1199,
+    "category": "fashion-women",
+    "description": "Elegant silk stole with traditional prints. A versatile accessory.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Silk+Stole"
+  },
+  {
+    "id": 97,
+    "name": "Zebronics Webcam",
+    "price": 1299,
+    "category": "electronics",
+    "description": "HD webcam with a built-in microphone for video conferencing and online classes.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Webcam"
+  },
+  {
+    "id": 98,
+    "name": "Bikaji Bikaneri Bhujia (1kg)",
+    "price": 280,
+    "category": "groceries",
+    "description": "The authentic crispy and spicy snack from Bikaner.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Bikaneri+Bhujia"
+  },
+  {
+    "id": 99,
+    "name": "Men's Linen Shirt",
+    "price": 1799,
+    "category": "fashion-men",
+    "description": "Breathable and lightweight linen shirt, perfect for Indian summers.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Linen+Shirt"
+  },
+  {
+    "id": 100,
+    "name": "Ganga Jal (Holy Water)",
+    "price": 99,
+    "category": "personal-care",
+    "description": "Pure and sacred Ganga Jal sourced from Gangotri for religious ceremonies.",
+    "image": "https://placehold.co/600x400/2a2a2a/ffffff?text=Ganga+Jal"
+  }
+]
